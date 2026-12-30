@@ -1,0 +1,86 @@
+[
+  {
+    "intent": "answer",
+    "text": "保险中的保额是什么意思"
+  },
+  {
+    "intent": "answer",
+    "text": "解释一下什么是免赔额"
+  },
+  {
+    "intent": "answer",
+    "text": "保险缴费方式有哪些"
+  },
+  {
+    "intent": "clause_qa",
+    "text": "安心医疗险等待期多久"
+  },
+  {
+    "intent": "clause_qa",
+    "text": "查询康宁险的免责条款"
+  },
+  {
+    "intent": "clause_qa",
+    "text": "第3条赔付条件是什么"
+  },
+  {
+    "intent": "recommend",
+    "text": "给我推荐一款医疗险"
+  },
+  {
+    "intent": "recommend",
+    "text": "帮我配置意外险"
+  },
+  {
+    "intent": "recommend",
+    "text": "按预算推荐保险方案"
+  },
+  {
+    "intent": "compare",
+    "text": "比较安心医疗和康宁医疗"
+  },
+  {
+    "intent": "compare",
+    "text": "对比两款保险的差异"
+  },
+  {
+    "intent": "compare",
+    "text": "这两款产品有什么区别"
+  },
+  {
+    "intent": "plan_modify",
+    "text": "修改我保存的保险方案"
+  },
+  {
+    "intent": "plan_modify",
+    "text": "调整我的方案预算"
+  },
+  {
+    "intent": "plan_modify",
+    "text": "从方案中删除一款产品"
+  },
+  {
+    "intent": "plan_query",
+    "text": "查看我保存的方案"
+  },
+  {
+    "intent": "plan_query",
+    "text": "列出我的保险方案"
+  },
+  {
+    "intent": "plan_query",
+    "text": "查询已保存的方案"
+  },
+  {
+    "intent": "unrelated",
+    "text": "帮我写一段代码"
+  },
+  {
+    "intent": "unrelated",
+    "text": "今天北京天气如何"
+  },
+  {
+    "intent": "unrelated",
+    "text": "讲一个笑话"
+  }
+]

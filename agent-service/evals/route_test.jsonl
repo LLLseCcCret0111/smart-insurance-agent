@@ -1,0 +1,8 @@
+{"text":"什么是免赔额","expected_intent":"answer"}
+{"text":"康宁医疗的等待期是多少","expected_intent":"clause_qa"}
+{"text":"想买医疗险，帮我推荐","expected_intent":"recommend"}
+{"text":"这两份医疗险有哪些区别","expected_intent":"compare"}
+{"text":"把我的方案预算改一下","expected_intent":"plan_modify"}
+{"text":"查看我的保险方案","expected_intent":"plan_query"}
+{"text":"讲个笑话","expected_intent":"unrelated"}
+

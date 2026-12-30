@@ -1,0 +1,4 @@
+{"id":"demo-1","intent":"clause_qa","route_fallback":false,"retrieved_ids":["p2","p3","p1"],"source_ids":["p2"],"insufficient_evidence":false,"workflow":"clause_qa","human_factual":true,"human_unsupported":false,"latency_ms":1200}
+{"id":"demo-2","intent":"recommend","route_fallback":false,"workflow":"ask_profile","latency_ms":800}
+{"id":"demo-3","intent":"clause_qa","route_fallback":false,"retrieved_ids":[],"source_ids":[],"insufficient_evidence":true,"workflow":"ask_product","latency_ms":700}
+

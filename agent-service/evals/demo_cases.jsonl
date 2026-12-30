@@ -1,0 +1,4 @@
+{"id":"demo-1","split":"demo","synthetic":true,"turns":["示例产品第3条是什么？"],"expected_intent":"clause_qa","relevant_ids":["p1","p2"],"answerable":true,"expected_answer":"由人工填写对应原文依据","expected_workflow":"clause_qa"}
+{"id":"demo-2","split":"demo","synthetic":true,"turns":["推荐医疗险"],"expected_intent":"recommend","expected_workflow":"ask_profile"}
+{"id":"demo-3","split":"demo","synthetic":true,"turns":["不存在的产品是否赔付？"],"expected_intent":"clause_qa","relevant_ids":[],"answerable":false,"expected_workflow":"ask_product"}
+

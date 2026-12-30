@@ -1,0 +1,33 @@
+**/.env
+**/.env.*
+!**/.env.example
+**/.venv/
+**/node_modules/
+**/__pycache__/
+**/*.pyc
+frontend/dist/
+**/.logs/
+
+# Python tooling caches and test output
+**/.pytest_cache/
+**/.ruff_cache/
+**/.mypy_cache/
+**/.coverage
+**/htmlcov/
+
+# Frontend build output
+**/dist/
+**/*.tsbuildinfo
+
+# Editors and operating systems
+**/.idea/
+**/.vscode/
+**/.DS_Store
+**/Thumbs.db
+
+# Runtime logs
+**/*.log
+
+# Course notebooks and local source documents
+agent-service/app/notebook/
+agent-service/app/data/raw/

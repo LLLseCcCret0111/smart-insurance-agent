@@ -189,8 +189,8 @@ uv run python -m scripts.evaluate_agent --cases evals/demo_cases.jsonl --predict
 uv run python -m scripts.evaluate_agent --cases evals/real_cases.jsonl --split test --live --mode all --k 4 --report evals/report.json
 ```
 
-在线评测会调用模型及相关服务，可能产生费用。演示样本为合成数据，不能代表真实效果。正式评测需标注意图、产品、版本与相关条款，结合 Recall@K、MRR、引用准确率、P50 和 P95 延迟分析结果。
+
 
 ## 当前验证范围
 
-已有单篇文档的 Milvus 只读 BM25 检索与引用验证。旧集合的产品与条款映射尚未核验。正式多产品知识库、重排效果和向量路由效果需在目标环境完成联调并使用独立标注集评估。
+已有单篇文档的 Milvus 只读 BM25 检索与引用验证。
